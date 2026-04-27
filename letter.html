@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Message 💌</title>
+
+<link rel="stylesheet" href="letter.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<section class="letter-page">
+
+<div class="letter-card">
+
+<h1>To My Love 💖</h1>
+
+<p id="typeText"></p>
+
+<button onclick="goNext()">Continue Our Story ✨</button>
+
+</div>
+
+</section>
+
+<!-- Music Button -->
+<div class="music-btn" onclick="toggleMusic()" id="musicBtn">
+    ▶ Play Our Song
+    </div>
+
+<!-- Audio -->
+<audio id="bgMusic" autoplay loop>
+    <source src="message-tune.mp3" type="audio/mp3">
+  </audio>
+
+<script src="letter.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+    }
+    
+    body{
+    background:linear-gradient(135deg,#fff0f5,#ffeef5,#fff8fb);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    overflow:hidden;
+    position:relative;
+    }
+    
+    .hearts::before{
+    content:"💖 💌 💗 ✨ 💞";
+    position:absolute;
+    top:8%;
+    left:0;
+    width:100%;
+    text-align:center;
+    font-size:28px;
+    opacity:.16;
+    animation:float 10s linear infinite;
+    }
+    
+    @keyframes float{
+    0%{transform:translateY(0);}
+    100%{transform:translateY(-35px);}
+    }
+    
+    .final-page{
+    width:100%;
+    max-width:430px;
+    z-index:2;
+    }
+    
+    .letter-box{
+    background:rgba(255,255,255,.82);
+    backdrop-filter:blur(14px);
+    padding:30px 24px;
+    border-radius:30px;
+    box-shadow:0 18px 42px rgba(0,0,0,.08);
+    text-align:center;
+    }
+    
+    h1{
+    font-size:32px;
+    color:#ff4f8b;
+    margin-bottom:18px;
+    }
+    
+    .line{
+    font-size:16px;
+    line-height:1.9;
+    color:#666;
+    margin-bottom:10px;
+    opacity:0;
+    transform:translateY(18px);
+    transition:1s ease;
+    }
+    
+    .line.show{
+    opacity:1;
+    transform:translateY(0);
+    }
+    
+    .sign{
+    margin-top:8px;
+    font-weight:600;
+    color:#ff4f8b;
+    }
+    
+    .replay-btn{
+    display:block;
+    margin-top:22px;
+    text-decoration:none;
+    background:linear-gradient(to right,#ff75a0,#ff9fc0);
+    color:#fff;
+    padding:14px;
+    border-radius:18px;
+    font-weight:700;
+    box-shadow:0 10px 22px rgba(255,105,180,.22);
+    transition:.3s;
+    }
+    
+    .replay-btn:hover{
+    transform:scale(1.03);
+    }
+    
+    @media(max-width:480px){
+    
+    h1{
+    font-size:28px;
+    }
+    
+    .line{
+    font-size:15px;
+    }
+    
+    }
+    #musicBtn{
+        position:fixed;
+        right:18px;
+        bottom:18px;
+        z-index:999;
+        border:none;
+        padding:13px 22px;
+        border-radius:40px;
+        background:linear-gradient(to right,#ff75a0,#ff9fc0);
+        color:#fff;
+        font-weight:700;
+        cursor:pointer;
+        box-shadow:0 10px 22px rgba(255,105,180,.22);
+        transition:.3s;
+        }
+        
+        #musicBtn:hover{
+        transform:scale(1.05);
+        }

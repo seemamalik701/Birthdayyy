@@ -1,0 +1,151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+    }
+    
+    body{
+    background:#fde8f0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    text-align:center;
+    overflow:hidden;
+    position:relative;
+    }
+    
+    /* Floating hearts background */
+    
+    body::before{
+    content:"💗 💖 💞 ✨ 💌";
+    position:absolute;
+    font-size:28px;
+    opacity:.15;
+    top:12%;
+    left:5%;
+    white-space:nowrap;
+    animation:floatHeart 10s linear infinite;
+    }
+    
+    @keyframes floatHeart{
+    0%{
+    transform:translateY(0);
+    }
+    100%{
+    transform:translateY(-650px);
+    }
+    }
+    
+    .reveal-page{
+    width:100%;
+    max-width:450px;
+    z-index:2;
+    animation:fadeUp 1.2s ease;
+    }
+    
+    @keyframes fadeUp{
+    from{
+    opacity:0;
+    transform:translateY(30px);
+    }
+    to{
+    opacity:1;
+    transform:translateY(0);
+    }
+    }
+    
+    /* Top Icon */
+    
+    .top-icon{
+    font-size:62px;
+    margin-bottom:18px;
+    animation:bounce 1.2s infinite alternate;
+    }
+    
+    @keyframes bounce{
+    from{
+    transform:translateY(0);
+    }
+    to{
+    transform:translateY(-10px);
+    }
+    }
+    
+    /* Heading */
+    
+    h1{
+    font-size:34px;
+    font-weight:700;
+    line-height:1.45;
+    color:#ff3f8e;
+    margin-bottom:14px;
+    text-shadow:0 4px 12px rgba(255,105,180,.22);
+    }
+    
+    /* Text */
+    
+    p{
+    font-size:15px;
+    color:#666;
+    margin-bottom:28px;
+    }
+    
+    /* Button */
+    
+    button{
+    padding:14px 28px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(to right,#ff75a0,#ff9fc0);
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    box-shadow:0 8px 20px rgba(255,105,180,.24);
+    transition:.3s;
+    }
+    
+    button:hover{
+    transform:scale(1.05);
+    }
+    
+    /* Mobile */
+    
+    @media(max-width:480px){
+    
+    h1{
+    font-size:28px;
+    }
+    
+    .top-icon{
+    font-size:54px;
+    }
+    
+    p{
+    font-size:14px;
+    }
+    
+    }
+    #musicBtn{
+        position: fixed;
+        bottom: 25px;
+        right: 20px;
+        padding: 18px 38px;
+        border: none;
+        border-radius: 50px;
+        background: #ff75a8;
+        color: white;
+        font-size: 20px;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 8px 20px rgba(255,105,160,0.35);
+        z-index: 9999;
+        transition: all 0.3s ease;
+        }
+        
+        #musicBtn:hover{
+        transform: scale(1.05);
+        background:#ff5e98;
+        }

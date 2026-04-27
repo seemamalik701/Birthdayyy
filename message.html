@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Open My Message 💌</title>
+
+<link rel="stylesheet" href="message.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<section class="message-page">
+
+<h1>Happy Birthday My Love  💖</h1>
+
+<div class="photo-card">
+
+<img src="bday-cake.png">
+</div>
+
+<button onclick="openLetter()">💌 Open My Message</button>
+
+</section>
+<!-- SAME button auto changes Play / Pause -->
+<button id="musicBtn" onclick="toggleMusic()">▶ Play Our Song</button>
+<audio id="bgMusic" autoplay loop>
+    <source src="bday tune.mp3" type="audio/mp3">
+    </audio>
+    
+    <script src="message.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+    }
+    
+    body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:linear-gradient(135deg,#fff0f5,#fff8f2,#ffeef6);
+    overflow:hidden;
+    }
+    
+    /* floating hearts background */
+    
+    body::before{
+    content:"💖 💌 💗 ✨ 💞";
+    position:absolute;
+    font-size:30px;
+    opacity:0.12;
+    top:10%;
+    left:5%;
+    animation:floatHearts 10s linear infinite;
+    white-space:nowrap;
+    }
+    
+    @keyframes floatHearts{
+    0%{
+    transform:translateY(0);
+    }
+    100%{
+    transform:translateY(-600px);
+    }
+    }
+    
+    .hero{
+    width:100%;
+    max-width:430px;
+    z-index:2;
+    }
+    
+    .hero-box{
+    background:rgba(255,255,255,0.72);
+    backdrop-filter:blur(16px);
+    padding:38px 24px;
+    border-radius:28px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    animation:fadeUp 1.2s ease;
+    }
+    
+    @keyframes fadeUp{
+    from{
+    opacity:0;
+    transform:translateY(30px);
+    }
+    to{
+    opacity:1;
+    transform:translateY(0);
+    }
+    }
+    
+    h1{
+    font-family:'Great Vibes',cursive;
+    font-size:42px;
+    line-height:1.3;
+    color:#ff4f8b;
+    margin-bottom:18px;
+    }
+    
+    p{
+    font-size:16px;
+    line-height:1.7;
+    color:#666;
+    margin-bottom:28px;
+    }
+    
+    button{
+    padding:14px 28px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(to right,#ff6a88,#ff99ac);
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    box-shadow:0 8px 20px rgba(255,105,180,.22);
+    transition:.3s;
+    }
+    
+    button:hover{
+    transform:scale(1.05);
+    }
+    
+    /* mobile */
+    
+    @media(max-width:480px){
+    
+    h1{
+    font-size:34px;
+    }
+    
+    p{
+    font-size:15px;
+    }
+    
+    }
+    #musicBtn{
+        position: fixed;
+        bottom: 25px;
+        right: 20px;
+        padding: 18px 38px;
+        border: none;
+        border-radius: 50px;
+        background: #ff75a8;
+        color: white;
+        font-size: 20px;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 8px 20px rgba(255,105,160,0.35);
+        z-index: 9999;
+        transition: all 0.3s ease;
+        }
+        
+        #musicBtn:hover{
+        transform: scale(1.05);
+        background:#ff5e98;
+        }

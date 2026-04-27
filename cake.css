@@ -1,0 +1,143 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+    }
+    
+    body{
+    background:linear-gradient(135deg,#fff6f7,#fffaf2,#fff1f6);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    overflow:hidden;
+    }
+    
+    .cake-page{
+    width:100%;
+    max-width:430px;
+    }
+    
+    .cake-box{
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(16px);
+    padding:28px 22px;
+    border-radius:28px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    }
+    
+    h1{
+    font-family:'Great Vibes',cursive;
+    font-size:40px;
+    color:#d4af37;
+    margin-bottom:10px;
+    }
+    
+    p{
+    font-size:15px;
+    color:#666;
+    margin-bottom:15px;
+    line-height:1.6;
+    }
+    
+    .touch-guide{
+    font-size:20px;
+    color:#ff4f8b;
+    margin-bottom:16px;
+    animation:pulse 1s infinite alternate;
+    }
+    
+    @keyframes pulse{
+    from{
+    transform:scale(1);
+    }
+    to{
+    transform:scale(1.08);
+    }
+    }
+    
+    /* Cake */
+    
+    .cake-area{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:8px;
+    }
+    
+    .cake-area img{
+    width:290px;
+    max-width:100%;
+    height:auto;
+    transition:1s ease;
+    }
+    
+    /* Wish text */
+    
+    #wishText{
+    margin-top:18px;
+    font-size:28px;
+    font-family:'Great Vibes',cursive;
+    color:#ff4f8b;
+    opacity:0;
+    transition:1s;
+    }
+    
+    /* Button */
+    
+    button{
+    margin-top:18px;
+    padding:14px 28px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(to right,#ff6a88,#ff99ac);
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    display:none;
+    box-shadow:0 8px 20px rgba(255,105,180,.22);
+    }
+    
+    button:hover{
+    transform:scale(1.05);
+    }
+    
+    /* Mobile */
+    
+    @media(max-width:480px){
+    
+    .cake-area img{
+    width:240px;
+    }
+    
+    h1{
+    font-size:34px;
+    }
+    
+    #wishText{
+    font-size:24px;
+    }
+    
+    }
+    #musicBtn{
+        position:fixed !important;
+        bottom:20px !important;
+        right:20px !important;
+        padding:14px 26px;
+        border:none;
+        border-radius:50px;
+        background:linear-gradient(to right,#ff75a0,#ff9fc0);
+        color:white;
+        font-size:16px;
+        font-weight:700;
+        cursor:pointer;
+        z-index:99999 !important;
+        display:block !important;
+        visibility:visible !important;
+        opacity:1 !important;
+        box-shadow:0 8px 20px rgba(255,105,180,.25);
+        }
